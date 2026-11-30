@@ -164,7 +164,7 @@ httpx==0.28.1
     #   weasel
 httpx-sse==0.4.3
     # via mcp
-httpx2==2.16.0
+httpx2==2.16.2
     # via
     #   google-genai
     #   huggingface-hub
