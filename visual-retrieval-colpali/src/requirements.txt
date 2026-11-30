@@ -404,7 +404,7 @@ python-multipart==0.0.34
     #   python-fasthtml
 pytz==2026.6
     # via gradio
-pyvespa==1.2.10
+pyvespa==1.2.11
     # via visual-retrieval-colpali (pyproject.toml)
 pywin32==312 ; sys_platform == 'win32'
     # via
