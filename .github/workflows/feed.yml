@@ -20,7 +20,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
     - uses: ruby/setup-ruby@v1
       with:
-        ruby-version: 4.0.6
+        ruby-version: 4.0.10
         bundler-cache: true
 
     - name: Generate feed-file (add empty frontmatter to README files first)
@@ -30,7 +30,7 @@ jobs:
         bundle exec jekyll build -p _plugins-vespafeed
 
     - name: Setup Python
-      uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
       with:
         python-version: '3.x'
 
