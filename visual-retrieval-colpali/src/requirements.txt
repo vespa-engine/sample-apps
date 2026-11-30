@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml --group huggingface --universal --python-version 3.11 -o src/requirements.txt
 accelerate==1.15.0
     # via peft
-annotated-doc==0.0.6
+annotated-doc==0.0.7
     # via
     #   fastapi
     #   typer
