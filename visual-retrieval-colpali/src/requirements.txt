@@ -397,7 +397,7 @@ python-fasthtml==0.14.23
     #   visual-retrieval-colpali (pyproject.toml)
     #   lucide-fasthtml
     #   shad4fast
-python-multipart==0.0.33
+python-multipart==0.0.34
     # via
     #   gradio
     #   mcp
