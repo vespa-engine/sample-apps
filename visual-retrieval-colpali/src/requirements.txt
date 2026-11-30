@@ -25,7 +25,7 @@ attrs==26.1.0
     #   referencing
 audioop-lts==0.2.2 ; python_full_version >= '3.13'
     # via gradio
-authlib==1.9.5
+authlib==1.9.10
     # via gradio
 beautifulsoup4==4.15.0
     # via python-fasthtml
