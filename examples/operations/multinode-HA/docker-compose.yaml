@@ -21,7 +21,7 @@ services:
   node0:
     container_name: node0
     hostname: node0.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: configserver,services
@@ -43,7 +43,7 @@ services:
   node1:
     container_name: node1
     hostname: node1.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: configserver,services
@@ -65,7 +65,7 @@ services:
   node2:
     container_name: node2
     hostname: node2.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: configserver,services
@@ -87,7 +87,7 @@ services:
   node3:
     container_name: node3
     hostname: node3.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -103,7 +103,7 @@ services:
   node4:
     container_name: node4
     hostname: node4.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -119,7 +119,7 @@ services:
   node5:
     container_name: node5
     hostname: node5.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -135,7 +135,7 @@ services:
   node6:
     container_name: node6
     hostname: node6.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -151,7 +151,7 @@ services:
   node7:
     container_name: node7
     hostname: node7.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -167,7 +167,7 @@ services:
   node8:
     container_name: node8
     hostname: node8.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
@@ -183,7 +183,7 @@ services:
   node9:
     container_name: node9
     hostname: node9.vespanet
-    image: vespaengine/vespa
+    image: vespaengine/vespa@sha256:0b049bedfff829c4df34503b521796e4b6d5415b96e70710278d9fa0101e192b
     networks:
       - vespanet
     command: services
