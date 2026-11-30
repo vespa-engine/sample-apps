@@ -422,7 +422,7 @@ referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-regex==2026.11.9
+regex==2026.11.25
     # via transformers
 requests==2.34.2
     # via
