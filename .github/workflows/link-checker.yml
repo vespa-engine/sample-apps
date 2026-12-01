@@ -11,6 +11,7 @@ on:
 
 jobs:
   test:
+    # Run on PRs with link-check. Adding another label does not start a check.
     if: >-
       github.event_name != 'pull_request' ||
       (contains(github.event.pull_request.labels.*.name, 'link-check') &&
