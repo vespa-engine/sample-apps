@@ -11,11 +11,11 @@ on:
 
 jobs:
   test:
-    # Run on PRs with link-check. Adding another label does not start a check.
+    # Run on PRs with run-link-check. Adding another label does not start a check.
     if: >-
       github.event_name != 'pull_request' ||
-      (contains(github.event.pull_request.labels.*.name, 'link-check') &&
-       (github.event.action != 'labeled' || github.event.label.name == 'link-check'))
+      (contains(github.event.pull_request.labels.*.name, 'run-link-check') &&
+       (github.event.action != 'labeled' || github.event.label.name == 'run-link-check'))
     uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@df8f5d9dc56d13ef33cc4ddb03c257bb5708f541
     with:
       public-github-links: true
