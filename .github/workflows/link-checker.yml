@@ -17,7 +17,7 @@ on:
 
 jobs:
   test:
-    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@e210617c36da75e2f6579f64e3981961815e39d6
+    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@39024f10be3f879a988469e567502badf79bdc62
     with:
       public-github-links: true
       additional-args: "--directory-index-file README.html"
