@@ -12,11 +12,9 @@ on:
 
 jobs:
   test:
-    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@88996f1a5a5df1e97e590d18932c6fab891aba0b # main
-    secrets:
-      github-app-id: ${{ secrets.LINK_CHECKER_APP_ID }}
-      github-app-priv-key: ${{ secrets.LINK_CHECKER_PRIVATE_KEY }}
+    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@75886e93c053be18f71c03eabf258acc79dff316
     with:
+      public-github-links: true
       additional-args: "--directory-index-file README.html"
       add-no-render-with-liquid: "true"
       build-plugins: |
