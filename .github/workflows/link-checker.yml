@@ -15,7 +15,7 @@ jobs:
       github.event_name != 'pull_request' ||
       (contains(github.event.pull_request.labels.*.name, 'link-check') &&
        (github.event.action != 'labeled' || github.event.label.name == 'link-check'))
-    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@39024f10be3f879a988469e567502badf79bdc62
+    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@df8f5d9dc56d13ef33cc4ddb03c257bb5708f541
     with:
       public-github-links: true
       additional-args: "--directory-index-file README.html"
