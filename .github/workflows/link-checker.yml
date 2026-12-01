@@ -2,21 +2,19 @@ name: Link checker
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "00 2 * * 1,3,5"
   pull_request:
     branches:
       - master
-    paths-ignore:
-      - Gemfile.lock
-  push:
-    branches:
-      - master
-    paths-ignore:
-      - Gemfile.lock
-  schedule:
-    - cron: "00 2 * * 1,3,5"
+    types: [opened, synchronize, reopened, labeled]
 
 jobs:
   test:
+    if: >-
+      github.event_name != 'pull_request' ||
+      (contains(github.event.pull_request.labels.*.name, 'link-check') &&
+       (github.event.action != 'labeled' || github.event.label.name == 'link-check'))
     uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@39024f10be3f879a988469e567502badf79bdc62
     with:
       public-github-links: true
