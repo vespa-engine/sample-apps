@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "jupyter>=1.1.1",
-    "pandas>=2.3.3",
-    "pyvespa>=0.62.0",
-    "vespacli>=8.591.16",
+    "pandas>=3.1.2",
+    "pyvespa>=1.2.11",
+    "vespacli>=8.796.11",
 ]
