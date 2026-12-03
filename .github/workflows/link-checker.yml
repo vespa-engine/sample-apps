@@ -2,21 +2,23 @@ name: Link checker
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - master
-    paths-ignore:
-      - Gemfile.lock
   schedule:
     - cron: "00 2 * * 1,3,5"
+  pull_request:
+    branches:
+      - master
+    types: [opened, synchronize, reopened, labeled]
 
 jobs:
   test:
-    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@88996f1a5a5df1e97e590d18932c6fab891aba0b # main
-    secrets:
-      github-app-id: ${{ secrets.LINK_CHECKER_APP_ID }}
-      github-app-priv-key: ${{ secrets.LINK_CHECKER_PRIVATE_KEY }}
+    # Run on PRs with run-link-check. Adding another label does not start a check.
+    if: >-
+      github.event_name != 'pull_request' ||
+      (contains(github.event.pull_request.labels.*.name, 'run-link-check') &&
+       (github.event.action != 'labeled' || github.event.label.name == 'run-link-check'))
+    uses: vespa-engine/gh-actions/.github/workflows/jekyll-link-checker.yml@df8f5d9dc56d13ef33cc4ddb03c257bb5708f541
     with:
+      public-github-links: true
       additional-args: "--directory-index-file README.html"
       add-no-render-with-liquid: "true"
       build-plugins: |
