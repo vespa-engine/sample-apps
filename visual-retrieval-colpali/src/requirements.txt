@@ -117,7 +117,7 @@ fsspec==2026.9.0
     #   gradio-client
     #   huggingface-hub
     #   torch
-google-auth==2.63.1
+google-auth==2.63.3
     # via google-genai
 google-genai==3.6.1
     # via visual-retrieval-colpali (pyproject.toml)
