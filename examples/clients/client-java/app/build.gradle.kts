@@ -12,8 +12,8 @@ dependencies {
     implementation(libs.guava)
 
     implementation("io.github.hakky54:ayza-for-pem:10.1.2")
-    implementation("org.eclipse.jetty:jetty-client:12.1.13")
-    implementation("org.eclipse.jetty.http2:jetty-http2-client-transport:12.1.13")
+    implementation("org.eclipse.jetty:jetty-client:12.1.16")
+    implementation("org.eclipse.jetty.http2:jetty-http2-client-transport:12.1.16")
     implementation("org.slf4j:slf4j-simple:2.0.20")
     implementation("commons-cli:commons-cli:1.11.0")
     implementation("com.yahoo.vespa:vespa-feed-client:8.763.13");
