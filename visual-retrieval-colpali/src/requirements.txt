@@ -339,7 +339,7 @@ pillow==13.0.0
     #   gradio
     #   matplotlib
     #   torchvision
-preshed==3.0.15
+preshed==3.0.16
     # via
     #   spacy
     #   thinc
