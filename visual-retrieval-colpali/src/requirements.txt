@@ -100,7 +100,7 @@ einops==0.8.2
     # via
     #   visual-retrieval-colpali (pyproject.toml)
     #   colpali-engine
-fastapi==0.165.0
+fastapi==0.165.2
     # via gradio
 fastcore==2.3.13
     # via
