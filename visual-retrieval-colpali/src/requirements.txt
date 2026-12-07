@@ -119,7 +119,7 @@ fsspec==2026.9.0
     #   torch
 google-auth==2.63.3
     # via google-genai
-google-genai==3.6.1
+google-genai==3.7.0
     # via visual-retrieval-colpali (pyproject.toml)
 gradio==6.32.0
     # via visual-retrieval-colpali (pyproject.toml:huggingface)
