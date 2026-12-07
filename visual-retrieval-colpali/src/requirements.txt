@@ -106,7 +106,7 @@ fastcore==2.3.19
     # via
     #   python-fasthtml
     #   pyvespa
-filelock==4.3.2
+filelock==4.3.3
     # via
     #   huggingface-hub
     #   torch
