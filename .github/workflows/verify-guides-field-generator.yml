@@ -11,6 +11,6 @@ on:
       
 jobs:
   test:
-    uses: vespa-engine/gh-actions/.github/workflows/verify-markdown-guides.yml@88996f1a5a5df1e97e590d18932c6fab891aba0b # main
+    uses: vespa-engine/gh-actions/.github/workflows/verify-markdown-guides.yml@9628ca4a83914cf5d0fa680df6557d2b1c7adaeb # main
     with:
       test-file: "field-generator/README.md"
