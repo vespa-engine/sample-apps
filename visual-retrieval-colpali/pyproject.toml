@@ -38,7 +38,7 @@ feed = [
 
 # Hugging Face installs these next to src/requirements.txt; keep gradio equal to sdk_version in src/README.md.
 [dependency-groups]
-huggingface = ["gradio[oauth,mcp]==6.32.0", "spaces"]
+huggingface = ["gradio[oauth,mcp]==6.33.0", "spaces"]
 
 [tool.ruff]
 # Exclude a variety of commonly ignored directories.
