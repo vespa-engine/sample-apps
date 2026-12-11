@@ -83,7 +83,7 @@ cuda-bindings==13.5.0 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via torch
 cuda-pathfinder==1.9.1 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via cuda-bindings
-cuda-toolkit==13.0.3.0 ; sys_platform == 'linux'
+cuda-toolkit==13.5.1 ; sys_platform == 'linux'
     # via torch
 cycler==0.12.1
     # via matplotlib
