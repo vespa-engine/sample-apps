@@ -476,7 +476,7 @@ soupsieve==4.1.4 ; python_full_version >= '3.11.5'
     # via beautifulsoup4
 spaces==0.53.0
     # via visual-retrieval-colpali (pyproject.toml:huggingface)
-spacy==3.8.18
+spacy==3.8.21
     # via visual-retrieval-colpali (pyproject.toml)
 spacy-legacy==3.0.12
     # via spacy
