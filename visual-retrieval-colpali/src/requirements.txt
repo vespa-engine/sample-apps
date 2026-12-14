@@ -224,7 +224,7 @@ mcp==1.30.0
     # via gradio
 mdurl==0.1.2
     # via markdown-it-py
-mpmath==1.3.0
+mpmath==1.4.1
     # via sympy
 murmurhash==1.0.16
     # via
