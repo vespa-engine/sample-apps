@@ -79,7 +79,7 @@ cryptography==51.0.1
     #   joserfc
     #   pyjwt
     #   pyvespa
-cuda-bindings==13.5.0 ; python_full_version < '3.15' and sys_platform == 'linux'
+cuda-bindings==13.5.1 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via torch
 cuda-pathfinder==1.9.1 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via cuda-bindings
