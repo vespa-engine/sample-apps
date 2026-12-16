@@ -16,6 +16,6 @@ on:
 
 jobs:
   main:
-    uses: vespa-engine/gh-actions/.github/workflows/verify-markdown-guides.yml@88996f1a5a5df1e97e590d18932c6fab891aba0b # main
+    uses: vespa-engine/gh-actions/.github/workflows/verify-markdown-guides.yml@d4946bcdd8200adf389f382b0d5c0214fb61bda7 # main
     with:
       test-config-path: "test/_test_config.yml"
