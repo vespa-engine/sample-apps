@@ -274,7 +274,7 @@ nvidia-cublas==13.1.1.3 ; sys_platform == 'linux'
     #   nvidia-cusolver
 nvidia-cuda-cupti==13.0.85 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
     # via cuda-toolkit
-nvidia-cuda-nvrtc==13.0.88 ; sys_platform == 'linux'
+nvidia-cuda-nvrtc==13.5.79 ; sys_platform == 'linux'
     # via
     #   cuda-toolkit
     #   nvidia-cublas
