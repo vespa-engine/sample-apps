@@ -408,7 +408,7 @@ pywin32==312 ; sys_platform == 'win32'
     # via
     #   docker
     #   mcp
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   accelerate
     #   gradio
