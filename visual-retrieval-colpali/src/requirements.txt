@@ -375,7 +375,7 @@ pygments==2.21.0
     # via rich
 pyjwt==2.15.1
     # via mcp
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 pypdf==7.2.0
     # via visual-retrieval-colpali (pyproject.toml)
