@@ -102,7 +102,7 @@ einops==0.8.2
     #   colpali-engine
 fastapi==0.168.3
     # via gradio
-fastcore==2.3.20
+fastcore==2.3.29
     # via
     #   python-fasthtml
     #   pyvespa
