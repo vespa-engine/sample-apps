@@ -25,7 +25,7 @@ attrs==26.1.0
     #   referencing
 audioop-lts==0.2.2 ; python_full_version >= '3.13'
     # via gradio
-authlib==1.9.12
+authlib==1.10.0
     # via gradio
 beautifulsoup4==4.15.0
     # via python-fasthtml
@@ -100,9 +100,9 @@ einops==0.8.2
     # via
     #   visual-retrieval-colpali (pyproject.toml)
     #   colpali-engine
-fastapi==0.168.3
+fastapi==0.168.4
     # via gradio
-fastcore==2.3.29
+fastcore==2.3.32
     # via
     #   python-fasthtml
     #   pyvespa
@@ -178,7 +178,7 @@ huggingface-hub==2.8.0
     #   peft
     #   tokenizers
     #   transformers
-hyperframe==6.2.0
+hyperframe==6.2.1
     # via h2
 idna==3.22
     # via
@@ -546,6 +546,7 @@ typer==0.29.5
 typing-extensions==4.16.0
     # via
     #   anyio
+    #   authlib
     #   beautifulsoup4
     #   fastapi
     #   google-genai
