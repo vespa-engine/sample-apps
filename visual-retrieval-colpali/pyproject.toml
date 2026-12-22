@@ -20,7 +20,7 @@ dependencies = [
     "shad4fast>=1.2.1",
     "google-genai>=1.0.0",
     "spacy",
-    "transformers==5.20.2",
+    "transformers==5.25.0",
     "h11>=0.16.0",
 ]
 
