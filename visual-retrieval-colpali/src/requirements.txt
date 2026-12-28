@@ -180,7 +180,7 @@ huggingface-hub==2.5.0
     #   transformers
 hyperframe==6.2.1
     # via h2
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
