@@ -231,7 +231,7 @@ murmurhash==1.0.16
     #   preshed
     #   spacy
     #   thinc
-networkx==3.6.1 ; python_full_version < '3.12'
+networkx==3.7 ; python_full_version < '3.12'
     # via torch
 networkx==3.7 ; python_full_version >= '3.12'
     # via torch
