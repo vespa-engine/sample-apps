@@ -210,7 +210,7 @@ lxml==6.2.1
     # via
     #   lucide-fasthtml
     #   pyvespa
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 markupsafe==3.0.4
     # via
