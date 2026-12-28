@@ -23,7 +23,7 @@ attrs==26.1.0
     # via
     #   jsonschema
     #   referencing
-audioop-lts==0.2.2 ; python_full_version >= '3.13'
+audioop-lts==0.3.1 ; python_full_version >= '3.13'
     # via gradio
 authlib==1.9.12
     # via gradio
