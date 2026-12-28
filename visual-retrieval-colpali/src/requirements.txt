@@ -523,7 +523,7 @@ tqdm==4.70.2
     #   peft
     #   spacy
     #   transformers
-transformers==5.20.2
+transformers==5.25.0
     # via
     #   visual-retrieval-colpali (pyproject.toml)
     #   colpali-engine
