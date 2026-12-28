@@ -371,7 +371,7 @@ pydantic-settings==2.16.3
     # via mcp
 pydub==0.25.1
     # via gradio
-pygments==2.21.0
+pygments==2.21.1
     # via rich
 pyjwt==2.15.1
     # via mcp
