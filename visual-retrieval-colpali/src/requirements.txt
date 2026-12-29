@@ -6,7 +6,7 @@ annotated-doc==0.0.7
     # via
     #   fastapi
     #   typer
-annotated-types==0.8.0
+annotated-types==0.9.0
     # via pydantic
 anyio==4.16.0
     # via
@@ -81,7 +81,7 @@ cryptography==51.0.1
     #   pyvespa
 cuda-bindings==13.5.1 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via torch
-cuda-pathfinder==1.10.1 ; python_full_version < '3.15' and sys_platform == 'linux'
+cuda-pathfinder==1.10.2 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via cuda-bindings
 cuda-toolkit==13.0.3.0 ; sys_platform == 'linux'
     # via torch
@@ -100,9 +100,9 @@ einops==0.8.2
     # via
     #   visual-retrieval-colpali (pyproject.toml)
     #   colpali-engine
-fastapi==0.168.4
+fastapi==0.170.1
     # via gradio
-fastcore==2.3.32
+fastcore==2.3.47
     # via
     #   python-fasthtml
     #   pyvespa
@@ -145,7 +145,7 @@ hpack==4.2.0
     # via h2
 httpcore==1.0.9
     # via httpx
-httpcore2==2.18.1 ; sys_platform != 'emscripten'
+httpcore2==2.18.4 ; sys_platform != 'emscripten'
     # via httpx2
 httpr==0.7.8
     # via pyvespa
@@ -161,7 +161,7 @@ httpx==0.29.0
     #   spaces
 httpx-sse==0.4.3
     # via mcp
-httpx2==2.18.1
+httpx2==2.18.4
     # via
     #   google-genai
     #   huggingface-hub
@@ -251,7 +251,7 @@ numpy==2.4.6 ; python_full_version < '3.12'
     #   thinc
     #   torchvision
     #   transformers
-numpy==2.5.5 ; python_full_version >= '3.12'
+numpy==2.6.0 ; python_full_version >= '3.12'
     # via
     #   accelerate
     #   blis
@@ -371,7 +371,7 @@ pydantic-settings==2.16.4
     # via mcp
 pydub==0.25.1
     # via gradio
-pygments==2.21.0
+pygments==2.21.1
     # via rich
 pyjwt==2.15.1
     # via mcp
@@ -385,7 +385,7 @@ python-dateutil==4.0.0
     #   pandas
     #   python-fasthtml
     #   pyvespa
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   visual-retrieval-colpali (pyproject.toml)
     #   pydantic-settings
@@ -422,7 +422,7 @@ referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-regex==2026.12.19
+regex==2026.12.31
     # via transformers
 requests==2.34.2
     # via
@@ -439,7 +439,11 @@ requests-toolbelt==1.0.0
     # via pyvespa
 rich==15.0.0
     # via typer
-rpds-py==2026.9.1
+rpds-py==2026.9.1 ; python_full_version < '3.12'
+    # via
+    #   jsonschema
+    #   referencing
+rpds-py==2026.12.2 ; python_full_version >= '3.12'
     # via
     #   jsonschema
     #   referencing
@@ -468,7 +472,7 @@ shad4fast==1.3.1
     # via visual-retrieval-colpali (pyproject.toml)
 shellingham==1.5.4
     # via typer
-smart-open==10.0.5
+smart-open==10.1.0
     # via weasel
 sniffio==1.3.1
     # via google-genai
@@ -489,7 +493,7 @@ srsly==2.5.6
     #   spacy
     #   thinc
     #   weasel
-sse-starlette==4.0.1
+sse-starlette==5.0.0
     # via mcp
 starlette==1.11.2
     # via
@@ -536,7 +540,7 @@ truststore==0.10.5 ; sys_platform != 'emscripten'
     # via
     #   httpcore2
     #   httpx2
-typer==0.29.5
+typer==0.30.3
     # via
     #   gradio
     #   hf-gradio
