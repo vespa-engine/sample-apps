@@ -31,6 +31,7 @@
 
     <vespa_version>8.806.16</vespa_version>
     <guice.version>7.0.0</guice.version>
+    <commons-lang3.version>3.22.0</commons-lang3.version>
     
     <kuromoji-ipadic.version>0.9.0</kuromoji-ipadic.version>
     <junit.version>5.10.1</junit.version>
@@ -51,6 +52,17 @@
     </repository>
 
   </repositories>
+
+  <dependencyManagement>
+    <dependencies>
+      <!-- jieba-analysis asks for commons-lang3 3.3.1, which has known security holes. Bundle a fixed version instead. -->
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>${commons-lang3.version}</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
 
   <dependencies>
     <dependency>
